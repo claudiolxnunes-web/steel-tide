@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "publicationOrigin": "https://steeltide-edwfkefe.manus.game",
+  "title": "Steel Tide: Batalha Naval",
+  "description": "Comande um cruzador no Atlântico de 1943: canhões de 203 mm, esquadrões de caças e bombardeiros, avarias a bordo e três zonas de controle em uma batalha naval 3D direto no navegador.",
+  "defaultCaptions": {
+    "x": "Steel Tide: Batalha Naval — assuma o comando de um cruzador no Atlântico de 1943, dispute as zonas A, B e C e lance caças e bombardeiros contra a Frota do Norte. Jogue no navegador.",
+    "facebook": "Steel Tide: Batalha Naval é uma batalha naval 3D no navegador: canhões, esquadrões aéreos, incêndios e alagamentos, e três zonas de controle em um Atlântico de 1943.",
+    "reddit": "Steel Tide: Batalha Naval — jogo de combate naval 3D em Three.js, em português: comande um cruzador pesado ou um contratorpedeiro, domine três zonas e derrote a Frota do Norte com canhões e aviação embarcada.",
+    "discord": "Steel Tide: Batalha Naval — batalha naval 3D no navegador: escolha seu navio, domine A/B/C e mande caças e bombardeiros contra a Frota do Norte."
+  },
+  "assets": {
+    "og": {
+      "digest": "sha256:d8e72f10a7c69acd2d0ffa9a4f9c3a0ca38961c27d13c7d1c31ae0ab501d4ed6",
+      "path": "share/d8e72f10a7c69acd2d0ffa9a4f9c3a0ca38961c27d13c7d1c31ae0ab501d4ed6.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630,
+      "sizeBytes": 1331902,
+      "sourcePath": "assets/share/og.png"
+    },
+    "favicon": {
+      "digest": "sha256:8ad94b22500bba8227c01a727ec57367a6ce8a8259c646ff32bc74028ea7ab01",
+      "path": "share/8ad94b22500bba8227c01a727ec57367a6ce8a8259c646ff32bc74028ea7ab01.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sizeBytes": 23976,
+      "sourcePath": "assets/share/favicon.png"
+    }
+  }
+}
